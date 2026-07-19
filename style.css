@@ -1,0 +1,33 @@
+/* Remove defaults-------------------------------- */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* container style---------------------- */
+#container {
+    width: 100vw;
+    height: 100vh;
+    background-color: aquamarine;
+}
+/* header styles------------ */
+#hd {
+    width: 100%;
+    height: 10vh;
+    background-color: rgb(31, 161, 161);
+
+}
+/* main styles----------------- */
+#mn {
+    width: 100%;
+    height: 75vh;
+    background-color: aquamarine;
+
+}
+/* footer style--------------------- */
+#ft {
+    width: 100%;
+    height: 15vh;
+    background-color: rgb(31, 161, 161);
+
+}
